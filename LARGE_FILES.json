@@ -1,0 +1,8 @@
+[
+  {
+    "sha256": "844ee58a0dd98ed80a7c0f732e478f01f22533958ae66269d12b87b5023da225",
+    "size": 309509120,
+    "parts": 4,
+    "path": "Lib/site-packages/torch/lib/torch_cpu.dll"
+  }
+]

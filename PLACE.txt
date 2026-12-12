@@ -1,0 +1,4 @@
+Place the contents of this repository in .venv/ of https://github.com/smartdev49/resdepth
+Then run: python restore_large_files.py
+This virtualenv was created with Python 3.14.8 at
+C:\Users\root\AppData\Local\Programs\Python\Python314
